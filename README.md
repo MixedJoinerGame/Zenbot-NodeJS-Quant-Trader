@@ -34,4 +34,4 @@ Ready to start automated quantitative trading? Get the latest version of the bot
 👉 **[Download Zenbot-NodeJS-Quant-Trader Releases](../../releases)**
 
 Be sure to check the release notes for installation instructions, environment setup, and API configuration guidelines.
-                     
+                      
